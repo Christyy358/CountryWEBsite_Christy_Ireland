@@ -6,7 +6,7 @@ nav a{
   margin:0 10px 0 10px;
   display:inline-block;
   width:20%;
-  text-align:center;
+  text-align:right;
 }
 
 /* Challenge 7: Make the font for all elements Arial */
@@ -19,11 +19,11 @@ a{
 }
 /* Challenge 9: Change the bottom border of the hyperlinks in the <nav> element to 2px solid black when the visitor hovers over it */
 nav a{
-  border: 2px solid black;
+  border: 2px solid rgb(135, 255, 141);
 }
 /* Challenge 10: Change the background color to blue and the text to white for elements with an class of "banner" */
 .banner{
-  background-color:aqua;
+  background-color:rgb(255, 144, 54);
 }
 /* Challenge 11: Make the font size bigger and the color of the text to blue for elements with a class of "main" */
 *{
