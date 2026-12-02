@@ -9,6 +9,10 @@ nav a{
   text-align:right;
 }
 
+.list{
+  font-display: block;
+}
+
 /* Challenge 7: Make the font for all elements Arial */
 *{
   font: Arial;
@@ -19,11 +23,16 @@ a{
 }
 /* Challenge 9: Change the bottom border of the hyperlinks in the <nav> element to 2px solid black when the visitor hovers over it */
 nav a{
-  border: 2px solid rgb(16, 158, 23);
+  border: 2px solid rgb(125, 240, 133);
 }
 /* Challenge 10: Change the background color to blue and the text to white for elements with an class of "banner" */
 .banner{
   background-color:rgb(255, 144, 54);
+}
+
+.id{
+  justify-content: center;
+  font:300;
 }
 /* Challenge 11: Make the font size bigger and the color of the text to blue for elements with a class of "main" */
 *{
@@ -31,6 +40,6 @@ nav a{
 }
 
 *{
-    background-color: beige;
+    background-color:blanchedalmond;
 }
 
