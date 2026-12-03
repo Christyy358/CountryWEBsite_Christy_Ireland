@@ -7,6 +7,7 @@ nav a{
   display:inline-block;
   width:20%;
   text-align:right;
+  text-align: center;
 }
 
 .list{
@@ -23,7 +24,7 @@ a{
 }
 /* Challenge 9: Change the bottom border of the hyperlinks in the <nav> element to 2px solid black when the visitor hovers over it */
 nav a{
-  border: 2px solid rgb(125, 240, 133);
+  border: 2px solid rgb(28, 190, 28);
 }
 /* Challenge 10: Change the background color to blue and the text to white for elements with an class of "banner" */
 .banner{
@@ -43,6 +44,6 @@ nav a{
     background-color:blanchedalmond;
 }
 
-img{
-  height: 100px;
+#center{
+  height: 500px;
 }
