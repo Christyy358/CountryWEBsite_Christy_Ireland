@@ -47,5 +47,7 @@ nav a{
 #center{
   height: 500px;
 }
-
+.gallery{
+   border: 10px solid rgb(255, 196, 0);
+}
  
