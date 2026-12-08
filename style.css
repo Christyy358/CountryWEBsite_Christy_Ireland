@@ -1,54 +1,68 @@
+.container{
+  display:flex;
+}
+*{
+  font: Arial;
+}
+
+a{
+  text-decoration: none;
+  background-color:blanchedalmond;
+}
 nav{
   padding: 10px;
 }
 nav a{
+  flex:1;
   color:rgb(245, 159, 0);
   margin:0 10px 0 10px;
   display:inline-block;
   width:20%;
   text-align:right;
   text-align: center;
+  border: 2px solid rgb(28, 190, 28);
 }
 
 .list{
   font-display: block;
 }
 
-/* Challenge 7: Make the font for all elements Arial */
-*{
-  font: Arial;
-}
-/* Challenge 8: Remove the underline for all hyperlinks */
-a{
-  text-decoration: none;
-}
-/* Challenge 9: Change the bottom border of the hyperlinks in the <nav> element to 2px solid black when the visitor hovers over it */
-nav a{
-  border: 2px solid rgb(28, 190, 28);
-}
-/* Challenge 10: Change the background color to blue and the text to white for elements with an class of "banner" */
 .banner{
   background-color:rgb(255, 144, 54);
+  justify-content: center;
+  align-items: center;
 }
 
-.id{
-  justify-content: center;
-  font:300;
+#title{
+  font-size:50pt;
 }
-/* Challenge 11: Make the font size bigger and the color of the text to blue for elements with a class of "main" */
 *{
   font:100; 
 }
 
-*{
-    background-color:blanchedalmond;
+.gallery{
+  border: 10px solid rgb(255, 230, 150);
 }
 
+.gallery div{
+  flex:1;
+  border:solid 1px black;
+  text-align:center;
+}
+.gallery img{
+  height:400px;
+  width:400px;
+  padding:15px;
+  border-radius: 15px;
+}
+.container{
+  display:flex;
+}
+
+
+/* 
 #center{
   height: 500px;
-}
-.gallery{
-   border: 10px solid rgb(255, 230, 150);
-}
- 
+} */
 
+ 
