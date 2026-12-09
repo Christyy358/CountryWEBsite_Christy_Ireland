@@ -64,6 +64,12 @@ nav a{
   padding:15px;
   border-radius: 15px;
 }
+
+.gallery{
+  font-size: 20px;
+}
+
+
 .container{
   display:flex;
 }
@@ -79,3 +85,13 @@ nav a{
   background-color: antiquewhite;
 }
  
+
+ .fred{
+  flex-wrap: wrap;
+  flex:1;
+  text-align:center;
+ }
+
+ .fredp{
+  font-size: 40px
+ }
