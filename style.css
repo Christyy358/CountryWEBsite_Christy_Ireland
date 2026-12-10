@@ -32,7 +32,13 @@ nav a{
 }
 
 .banner{
-  background-color:rgb(68, 189, 68);
+  background-color:rgb(5, 148, 5);
+  justify-content: center;
+  align-items: center;
+}
+
+.friends{
+  background-color:rgb(5, 148, 5);
   justify-content: center;
   align-items: center;
 }
@@ -45,17 +51,19 @@ nav a{
 #title{
   font-size:50pt;
 }
+
+
 *{
   font:100; 
 }
 
 .gallery{
-  border: 10px solid rgb(255, 230, 150);
+  border: 10px solid rgb(255, 209, 150);
 }
 
 .gallery div{
   flex:1;
-  border:solid 1px black;
+  border:solid 1px rgb(250, 175, 119);
   text-align:center;
 }
 .gallery img{
@@ -74,17 +82,10 @@ nav a{
   display:flex;
 }
 
-
-/* 
-#center{
-  height: 500px;
-} */
-
-
 *{
-  background-color: antiquewhite;
+  background-color: rgb(241, 217, 184);
 }
- 
+
 
  .fred{
   flex-wrap: wrap;
@@ -93,5 +94,10 @@ nav a{
  }
 
  .fredp{
-  font-size: 40px
+  text-align: center;
+  font-size: 40px;
+  color: rgb(77, 155, 5);
  }
+
+
+
