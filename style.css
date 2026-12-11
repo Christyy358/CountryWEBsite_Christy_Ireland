@@ -56,6 +56,14 @@ nav a{
   text-align: center;
 }
 
+.home{
+  font-size:50pt;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  color: rgb(255, 248, 231);
+}
+  
 
 *{
   font:100; 
@@ -115,4 +123,3 @@ nav a{
   justify-content: center
   
  }
-
