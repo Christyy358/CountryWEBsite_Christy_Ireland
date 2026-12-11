@@ -61,7 +61,7 @@ nav a{
   display: flex;
   justify-content: center;
   text-align: center;
-  color: rgb(255, 248, 231);
+  color:darkorange
 }
   
 
@@ -95,7 +95,8 @@ nav a{
 }
 
 *{
-  background-color: rgb(241, 217, 184);
+  background-image: url(https://t4.ftcdn.net/jpg/04/16/08/83/360_F_416088383_VYKbwdq0S4vqGwQJkZ8ZIRNDWITvjvP4.jpg);
+  background-size: cover;
 }
 
 
