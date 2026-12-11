@@ -41,6 +41,7 @@ nav a{
   background-color:rgb(5, 148, 5);
   justify-content: center;
   align-items: center;
+  text-align: center;
 }
 
 .container{
@@ -50,6 +51,9 @@ nav a{
 
 #title{
   font-size:50pt;
+  display: flex;
+  justify-content: center;
+  text-align: center;
 }
 
 
@@ -90,7 +94,7 @@ nav a{
  .fred{
   flex-wrap: wrap;
   flex:1;
-  text-align:center;
+  text-align:end;
  }
 
  .fredp{
@@ -99,5 +103,16 @@ nav a{
   color: rgb(77, 155, 5);
  }
 
+ .lock{
+  flex-wrap: wrap;
+  flex:1;
+  text-align: left;
+ }
 
+
+ .center{
+  display:flex;
+  justify-content: center
+  
+ }
 
