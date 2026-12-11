@@ -70,12 +70,12 @@ nav a{
 }
 
 .gallery{
-  border: 10px solid rgb(255, 209, 150);
+  border: 10px solid rgb(255, 255, 255);
 }
 
 .gallery div{
   flex:1;
-  border:solid 1px rgb(250, 175, 119);
+  border:solid 1px rgb(255, 255, 255);
   text-align:center;
 }
 .gallery img{
