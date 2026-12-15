@@ -124,3 +124,8 @@ nav a{
   justify-content: center
   
  }
+
+ .saint{
+  display:flex;
+  justify-content: center
+ }
