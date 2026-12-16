@@ -50,20 +50,22 @@ nav a{
 }
 
 #title{
-  font-size:50pt;
+  font-size:30pt;
   display: flex;
   justify-content: center;
   text-align: center;
 }
 
 .home{
-  font-size:50pt;
-  display: flex;
+  display:flex;
   justify-content: center;
   text-align: center;
   color:darkorange
 }
   
+.home h1{
+    font-size:60pt;
+}
 
 *{
   font:100; 
@@ -89,6 +91,17 @@ nav a{
   font-size: 20px;
 }
 
+
+.hork{
+  border-radius: 50px;
+  flex:1;
+  border:solid 1px rgb(255, 0, 0);
+
+}
+
+.hork div{
+  flex:1;
+}
 
 .container{
   display:flex;
